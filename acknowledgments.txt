@@ -1,0 +1,57 @@
+Programming Assignment 4:  K-d Trees
+
+
+/******************************************************************************
+ *  Describe whatever help, if any, that you received on this assignment.
+ *    - Include help from individuals, including course staff, lab TAs,
+ *      classmates, friends, and external sources. Attribute them by
+ *      name; specify the nature of the help; and include the date(s)
+ *      on which you received help.
+ *    - Do not include course materials (such as the lectures, precepts,
+ *      booksite, textbook, and Ed Discussion).
+ *    - Write "none" if you did not receive any help.
+ *
+ *  Here is an example:
+ *
+ *      9/10/24 Grace Hopper (lab TA)
+ *      Helped me fix a bug in my code that mapped from 2D coordinates
+ *      to 1D coordinates.
+ *
+ *      9/12/24 John von Neumann (classmate)
+ *      Helped me understand the meaning of "backwash" and why my code
+ *      was failing the backwash tests.
+ *
+ ******************************************************************************/
+
+20/03/2026 Google Gemini
+Briefly responded to my question about what the double representation for
+positive and negative infinity are in Java, giving me a simple table with
+"Double.POSITIVE_INFINITY"
+"Double.NEGATIVE_INFINITY"
+also noting a useful way to compute them as 1.0/0.0, -1.0/0.0, respectively,
+which reminded me (from COS 126) that division by 0.0 results in infinity.
+
+
+/******************************************************************************
+ *  Write and sign the following student acknowledgment of original work.
+ *  For your signature, type /s/, followed by your name.
+ *  Each partner must do this. Here is an example:
+ *
+ *      This programming assignment represents my own work in accordance
+ *      with University regulations.  /s/ Ada Lovelace
+ *
+ *      This programming assignment represents my own work in accordance
+ *      with University regulations.  /s/ Alan Turing
+ ******************************************************************************/
+
+This programming assignment represents my own work in accordance with 
+University regulations.  /s/ Luke Jones
+
+
+/******************************************************************************
+ *  If you worked with a partner, did you and your partner adhere to the
+ *  rules for partnering as outlined on the course syllabus?
+ *  Write "NA" if you did not work with a partner.
+ ******************************************************************************/
+
+YES.

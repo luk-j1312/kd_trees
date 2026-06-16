@@ -1,0 +1,32 @@
+Programming Assignment 4: K-d Trees
+
+
+Answer these questions after you implement your solution.
+
+
+/* *****************************************************************************
+ * What is your assessment of the assignment? Was it helpful? Was it fun?
+ * Give it a grade from 1 (bad) to 5 (good)
+ **************************************************************************** */
+
+It was quite helpful from a learning perspective---I thought implementing 
+what is so intuitively only geometrically would be really hard, but it was 
+fairly doable (with extensive reliance on RectHV, Queues and Point2D. 4,
+because saying it was fun would be strong, but it was still fulfilling.
+
+/* *****************************************************************************
+ * How did you use AI to complete this assignment? Remember that AI isn't
+ * banned, it's only discouraged, so we won't penalize you in any way for
+ * any kind of AI usage.
+ **************************************************************************** */
+
+I just asked Google's Gemini about the double representation of negative and
+positive infinities for the sake of setting a single node's rectangle:
+
+"what are the double representations in java for plus/minus infinity?"
+
+/* *****************************************************************************
+ *  List any other comments here. Feel free to provide any feedback   
+ *  on how much you learned from doing the assignment, and whether    
+ *  you enjoyed doing it.                                             
+ **************************************************************************** */
